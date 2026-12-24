@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th" data-cover="pink" data-look="light" data-paper="dot" data-ink="blue" data-pen="playpen">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>จดจำ planner</title>
+<meta name="description" content="สมุดแพลนเนอร์ออนไลน์ใช้ฟรี ไม่ต้องสมัครสมาชิก to-do list ปฏิทิน นิสัย เป้าหมาย และรายรับรายจ่าย">
+<meta property="og:title" content="จดจำ planner">
+<meta property="og:description" content="สมุดแพลนเนอร์ออนไลน์ใช้ฟรี ไม่ต้องสมัครสมาชิก">
+<meta name="theme-color" content="#f3a5bd">
+<meta name="apple-mobile-web-app-title" content="จดจำ">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png">
+<link rel="apple-touch-icon" href="icons/180.png">
+<script>try{var j=JSON.parse(localStorage.getItem("jodjat-look")||"0");for(var k in j)k==="css"?document.documentElement.style.cssText=j[k]:document.documentElement.dataset[k]=j[k]}catch(e){}</script>
+<link rel="stylesheet" href="css/colors.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="fonts/main.css">
+</head>
+<body>
+<div id="app"><div class="desk"><div class="wait"><p>Loading</p></div></div></div>
+<script src="lib/preact.js"></script>
+<script src="lib/hooks.js"></script>
+<script src="lib/htm.js"></script>
+<script src="js/core.js"></script>
+<script src="js/parse.js"></script>
+<script src="js/model.js"></script>
+<script src="js/bank.js"></script>
+<script src="js/palette.js"></script>
+<script src="js/color.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/art.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/drag.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/all.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/sheets.js"></script>
+<script src="js/app.js"></script>
+<script>if(!window.preact||!window.preactHooks||!window.htm)document.querySelector(".wait p").textContent="โหลดไม่สำเร็จ ตรวจอินเทอร์เน็ตแล้วเปิดใหม่"</script>
+<script>if("serviceWorker"in navigator&&location.protocol==="https:"||location.hostname==="localhost")navigator.serviceWorker.register("sw.js").catch(function(){})</script>
+</body>
+</html>
